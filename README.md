@@ -1,6 +1,7 @@
 # Introduction
 
 “Gradually, then suddenly”
+
 This phrase, now popularised in some meme cultures, originates from Ernest Hemingway's 1926 novel, The Sun Also Rises. In the book, the character Mike is asked how he went bankrupt, and he replies, "Two ways. Gradually, then suddenly," 
 
 Whether you have realised it or not, IT Service Management (ITSM) as a discipline has changed forever. This is a fate shared by so many other disciplines with the advent of the transformative power of generally available artificial intelligence.
